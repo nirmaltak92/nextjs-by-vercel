@@ -7,7 +7,7 @@ export default async function Page() {
  
   return (
     <main>
-      <Breadcrumbs
+      <Breadcrumbs // showing the labels like Home / Invoices / Create Invoice
         breadcrumbs={[
           { label: 'Invoices', href: '/dashboard/invoices' },
           {
